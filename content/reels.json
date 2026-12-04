@@ -18,17 +18,18 @@
   {
     "video": "/assets/videos/discord-preview-720p.mp4",
     "title": {
-      "en": "New menu launch",
+      "en": "DISCORD HISTORY",
       "ar": "إطلاق القائمة الجديدة"
     },
     "client": {
-      "en": "[Client name]",
+      "en": "Discord",
       "ar": "[اسم العميل]"
     },
     "category": {
       "en": "Food & Drinks",
       "ar": "مطاعم ومشروبات"
-    }
+    },
+    "cover": "/assets/images/cover-2.png"
   },
   {
     "title": {
