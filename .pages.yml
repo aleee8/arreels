@@ -1,0 +1,308 @@
+# Pages CMS configuration (https://app.pagescms.org)
+# This is the online editor for the website. Each entry under `content`
+# becomes a section in the editor's menu.
+
+settings:
+  content:
+    merge: true   # keep any keys in the JSON files that aren't listed here
+
+media:
+  - name: images
+    label: Photos & logos
+    input: assets/images
+    output: /assets/images
+    categories: [image]
+    rename: safe
+  - name: videos
+    label: Videos
+    input: assets/videos
+    output: /assets/videos
+    extensions: [mp4, webm]
+    rename: safe
+
+components:
+  bi:
+    type: object
+    fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: عربي (Arabic)
+        type: string
+  biText:
+    type: object
+    fields:
+      - name: en
+        label: English
+        type: text
+      - name: ar
+        label: عربي (Arabic)
+        type: text
+  biList:
+    type: object
+    fields:
+      - name: en
+        label: English (one item per line)
+        type: string
+        list: true
+      - name: ar
+        label: عربي (Arabic)
+        type: string
+        list: true
+
+content:
+  # ---------------------------------------------------------------- Reels
+  - name: reels
+    label: Reels
+    type: file
+    path: content/reels.json
+    list: true
+    fields:
+      - name: video
+        label: Video
+        description: MP4, exported at 720p. Under 10 MB is ideal so it loads fast on phones.
+        type: file
+        options:
+          media: videos
+          extensions: [mp4, webm]
+      - name: title
+        label: Title
+        component: bi
+      - name: client
+        label: Client
+        description: The business name. Usually the same in both languages.
+        component: bi
+      - name: category
+        label: Category
+        description: Becomes a filter button. Spell it exactly the same on every reel in that category (e.g. "Food & Drinks" / "مطاعم ومشروبات").
+        component: bi
+      - name: cover
+        label: Cover image (optional)
+        description: Shown before the video plays. If empty, the first frame is used.
+        type: image
+        options:
+          media: images
+
+  # ---------------------------------------------------------------- Showreel & numbers
+  - name: hero
+    label: Showreel & numbers
+    type: file
+    path: content/hero.json
+    fields:
+      - name: showreel
+        label: Showreel
+        description: 15–30 seconds, vertical (9:16), plays muted on a loop at the top of the site.
+        type: file
+        options:
+          media: videos
+          extensions: [mp4, webm]
+      - name: heroBadge
+        label: Floating badge on the showreel
+        type: object
+        fields:
+          - name: value
+            label: Number (leave empty to hide)
+            type: string
+          - name: label
+            label: Label
+            component: bi
+      - name: stats
+        label: Numbers strip
+        type: object
+        list:
+          max: 4
+        fields:
+          - name: value
+            label: Number
+            type: string
+          - name: label
+            label: Label
+            component: bi
+
+  # ---------------------------------------------------------------- Services
+  - name: services
+    label: Services & prices
+    type: file
+    path: content/services.json
+    list: true
+    fields:
+      - name: name
+        label: Name
+        component: bi
+      - name: price
+        label: Price
+        component: bi
+      - name: desc
+        label: Short description
+        component: biText
+      - name: features
+        label: What's included
+        component: biList
+      - name: featured
+        label: Highlight as "Most popular"
+        type: boolean
+
+  # ---------------------------------------------------------------- Clients
+  - name: clients
+    label: Clients
+    type: file
+    path: content/clients.json
+    list: true
+    fields:
+      - name: name
+        label: Name
+        component: bi
+      - name: logo
+        label: Logo (optional)
+        description: PNG with a transparent background looks best.
+        type: image
+        options:
+          media: images
+
+  # ---------------------------------------------------------------- Reviews
+  - name: reviews
+    label: Reviews
+    type: file
+    path: content/reviews.json
+    list: true
+    fields:
+      - name: quote
+        label: Review
+        component: biText
+      - name: name
+        label: Client name
+        component: bi
+      - name: business
+        label: Business
+        component: bi
+
+  # ---------------------------------------------------------------- About
+  - name: about
+    label: About & photos
+    type: file
+    path: content/about.json
+    fields:
+      - name: text
+        label: About text
+        description: Leave an empty line between paragraphs.
+        component: biText
+      - name: photo
+        label: Your photo
+        description: A photo of you filming works best.
+        type: image
+        options:
+          media: images
+      - name: bts
+        label: Behind-the-scenes photos
+        type: object
+        list: true
+        fields:
+          - name: photo
+            label: Photo (square looks best)
+            type: image
+            options:
+              media: images
+
+  # ---------------------------------------------------------------- Contact
+  - name: contact
+    label: Contact & info
+    type: file
+    path: content/contact.json
+    fields:
+      - name: whatsappNumber
+        label: WhatsApp number
+        description: With country code, numbers only. Example 96170123456. Until it's filled in, WhatsApp buttons open Instagram.
+        type: string
+        pattern:
+          regex: '^[0-9 +]*$'
+          message: Numbers only, with the country code.
+      - name: whatsappMessage
+        label: Message pre-filled when someone taps WhatsApp
+        component: biText
+      - name: email
+        label: Email (optional)
+        type: string
+      - name: instagram
+        label: Business Instagram username
+        description: Without the @, e.g. ar.reels1
+        type: string
+        required: true
+      - name: instagramPersonal
+        label: Personal Instagram username (optional)
+        type: string
+      - name: ownerName
+        label: Full name
+        component: bi
+      - name: firstName
+        label: First name (used in "Hi, I'm …")
+        component: bi
+      - name: location
+        label: City, country
+        component: bi
+      - name: defaultLanguage
+        label: Language visitors see first
+        type: select
+        options:
+          values:
+            - { value: auto, label: "Automatic: Arabic if their phone is in Arabic" }
+            - { value: ar, label: Always Arabic }
+            - { value: en, label: Always English }
+
+  # ---------------------------------------------------------------- How it works
+  - name: process
+    label: How it works
+    type: file
+    path: content/process.json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        component: bi
+      - name: text
+        label: Text
+        component: biText
+
+  # ---------------------------------------------------------------- Page wording
+  - name: wording
+    label: Page wording
+    type: file
+    path: content/wording.json
+    fields:
+      - { name: role, label: Small line above the headline, component: bi }
+      - { name: heroTitle, label: "Big headline (<em>…</em> = red words, <br> = new line)", component: biText }
+      - { name: heroLede, label: Text under the headline, component: biText }
+      - { name: ctaWhatsapp, label: WhatsApp button, component: bi }
+      - { name: ctaWork, label: '"See my work" button', component: bi }
+      - { name: ctaInstagram, label: Instagram button, component: bi }
+      - { name: navWork, label: "Menu: Work", component: bi }
+      - { name: navServices, label: "Menu: Services", component: bi }
+      - { name: navAbout, label: "Menu: About", component: bi }
+      - { name: navContact, label: "Menu: Contact", component: bi }
+      - { name: navCta, label: Red button in the top bar, component: bi }
+      - { name: workEyebrow, label: "Reels: small label", component: bi }
+      - { name: workTitle, label: "Reels: heading", component: bi }
+      - { name: workHint, label: "Reels: hint text", component: biText }
+      - { name: filterAll, label: '"All" filter button', component: bi }
+      - { name: clientsLabel, label: Clients strip label, component: bi }
+      - { name: servicesEyebrow, label: "Services: small label", component: bi }
+      - { name: servicesTitle, label: "Services: heading", component: bi }
+      - { name: servicesHint, label: "Services: text", component: biText }
+      - { name: mostPopular, label: '"Most popular" badge', component: bi }
+      - { name: askAbout, label: Service button, component: bi }
+      - { name: processEyebrow, label: "How it works: small label", component: bi }
+      - { name: processTitle, label: "How it works: heading", component: bi }
+      - { name: quotesEyebrow, label: "Reviews: small label", component: bi }
+      - { name: quotesTitle, label: "Reviews: heading", component: bi }
+      - { name: aboutEyebrow, label: "About: small label", component: bi }
+      - { name: aboutHi, label: "About: \"Hi, I'm\"", component: bi }
+      - { name: photoPlaceholder, label: Text shown when there's no photo, component: bi }
+      - { name: btsLabel, label: Behind-the-scenes label, component: bi }
+      - { name: contactEyebrow, label: "Contact: small label", component: bi }
+      - { name: contactTitle, label: "Contact: big heading (<em>…</em> = red words, <br> = new line)", component: biText }
+      - { name: contactLede, label: "Contact: text", component: biText }
+      - { name: toTop, label: '"Back to top" link', component: bi }
+      - { name: videoSoon, label: '"Video coming soon" text', component: bi }
+      - { name: pageTitle, label: Browser tab title, component: bi }
+      - { name: metaDescription, label: Description shown on Google, component: biText }
+      - { name: switchTo, label: Language button (for screen readers), component: bi }
