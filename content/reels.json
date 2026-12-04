@@ -1,50 +1,115 @@
 [
   {
-    "video": "", "cover": "",
-    "title": { "en": "Grand opening teaser", "ar": "إعلان الافتتاح" },
-    "client": { "en": "[Client name]", "ar": "[اسم العميل]" },
-    "category": { "en": "Food & Drinks", "ar": "مطاعم ومشروبات" }
+    "title": {
+      "en": "Grand opening teaser",
+      "ar": "إعلان الافتتاح"
+    },
+    "client": {
+      "en": "[Client name]",
+      "ar": "[اسم العميل]"
+    },
+    "category": {
+      "en": "Food & Drinks",
+      "ar": "مطاعم ومشروبات"
+    }
   },
   {
-    "video": "", "cover": "",
-    "title": { "en": "New menu launch", "ar": "إطلاق القائمة الجديدة" },
-    "client": { "en": "[Client name]", "ar": "[اسم العميل]" },
-    "category": { "en": "Food & Drinks", "ar": "مطاعم ومشروبات" }
+    "title": {
+      "en": "New menu launch",
+      "ar": "إطلاق القائمة الجديدة"
+    },
+    "client": {
+      "en": "[Client name]",
+      "ar": "[اسم العميل]"
+    },
+    "category": {
+      "en": "Food & Drinks",
+      "ar": "مطاعم ومشروبات"
+    }
   },
   {
-    "video": "", "cover": "",
-    "title": { "en": "Membership promo", "ar": "عرض الاشتراكات" },
-    "client": { "en": "[Client name]", "ar": "[اسم العميل]" },
-    "category": { "en": "Fitness", "ar": "لياقة" }
+    "title": {
+      "en": "Membership promo",
+      "ar": "عرض الاشتراكات"
+    },
+    "client": {
+      "en": "[Client name]",
+      "ar": "[اسم العميل]"
+    },
+    "category": {
+      "en": "Fitness",
+      "ar": "لياقة"
+    }
   },
   {
-    "video": "", "cover": "",
-    "title": { "en": "Coach spotlight", "ar": "تعريف بالمدرّب" },
-    "client": { "en": "[Client name]", "ar": "[اسم العميل]" },
-    "category": { "en": "Fitness", "ar": "لياقة" }
+    "title": {
+      "en": "Coach spotlight",
+      "ar": "تعريف بالمدرّب"
+    },
+    "client": {
+      "en": "[Client name]",
+      "ar": "[اسم العميل]"
+    },
+    "category": {
+      "en": "Fitness",
+      "ar": "لياقة"
+    }
   },
   {
-    "video": "", "cover": "",
-    "title": { "en": "New collection drop", "ar": "إطلاق التشكيلة الجديدة" },
-    "client": { "en": "[Client name]", "ar": "[اسم العميل]" },
-    "category": { "en": "Fashion & Beauty", "ar": "أزياء وتجميل" }
+    "title": {
+      "en": "New collection drop",
+      "ar": "إطلاق التشكيلة الجديدة"
+    },
+    "client": {
+      "en": "[Client name]",
+      "ar": "[اسم العميل]"
+    },
+    "category": {
+      "en": "Fashion & Beauty",
+      "ar": "أزياء وتجميل"
+    }
   },
   {
-    "video": "", "cover": "",
-    "title": { "en": "Salon transformation", "ar": "قبل وبعد في الصالون" },
-    "client": { "en": "[Client name]", "ar": "[اسم العميل]" },
-    "category": { "en": "Fashion & Beauty", "ar": "أزياء وتجميل" }
+    "title": {
+      "en": "Salon transformation",
+      "ar": "قبل وبعد في الصالون"
+    },
+    "client": {
+      "en": "[Client name]",
+      "ar": "[اسم العميل]"
+    },
+    "category": {
+      "en": "Fashion & Beauty",
+      "ar": "أزياء وتجميل"
+    }
   },
   {
-    "video": "", "cover": "",
-    "title": { "en": "Event highlights", "ar": "أبرز لحظات الحدث" },
-    "client": { "en": "[Client name]", "ar": "[اسم العميل]" },
-    "category": { "en": "Events", "ar": "مناسبات" }
+    "title": {
+      "en": "Event highlights",
+      "ar": "أبرز لحظات الحدث"
+    },
+    "client": {
+      "en": "[Client name]",
+      "ar": "[اسم العميل]"
+    },
+    "category": {
+      "en": "Events",
+      "ar": "مناسبات"
+    }
   },
   {
-    "video": "", "cover": "",
-    "title": { "en": "Product showcase", "ar": "عرض المنتج" },
-    "client": { "en": "[Client name]", "ar": "[اسم العميل]" },
-    "category": { "en": "Business", "ar": "أعمال" }
+    "title": {
+      "en": "Product showcase",
+      "ar": "عرض المنتج"
+    },
+    "client": {
+      "en": "[Client name]",
+      "ar": "[اسم العميل]"
+    },
+    "category": {
+      "en": "Business",
+      "ar": "أعمال"
+    },
+    "cover": "/assets/images/cover.png"
   }
 ]
