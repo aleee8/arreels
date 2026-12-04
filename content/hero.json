@@ -30,10 +30,10 @@
       }
     },
     {
-      "value": "1 tap",
+      "value": "1",
       "label": {
-        "en": "to book on WhatsApp",
-        "ar": "للحجز على واتساب"
+        "en": "tap to book on WhatsApp",
+        "ar": "ضغطة للحجز على واتساب"
       }
     }
   ]
