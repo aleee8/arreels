@@ -1,10 +1,1 @@
-[
-  { "name": { "en": "[Client 1]", "ar": "[عميل 1]" }, "logo": "" },
-  { "name": { "en": "[Client 2]", "ar": "[عميل 2]" }, "logo": "" },
-  { "name": { "en": "[Client 3]", "ar": "[عميل 3]" }, "logo": "" },
-  { "name": { "en": "[Client 4]", "ar": "[عميل 4]" }, "logo": "" },
-  { "name": { "en": "[Client 5]", "ar": "[عميل 5]" }, "logo": "" },
-  { "name": { "en": "[Client 6]", "ar": "[عميل 6]" }, "logo": "" },
-  { "name": { "en": "[Client 7]", "ar": "[عميل 7]" }, "logo": "" },
-  { "name": { "en": "[Client 8]", "ar": "[عميل 8]" }, "logo": "" }
-]
+[]

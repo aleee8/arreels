@@ -23,17 +23,17 @@
       }
     },
     {
-      "value": "[#]",
+      "value": "2",
       "label": {
-        "en": "businesses served",
-        "ar": "عميل تعاملت معه"
+        "en": "languages: English & Arabic",
+        "ar": "لغتان: عربي وإنجليزي"
       }
     },
     {
-      "value": "[48h]",
+      "value": "1 tap",
       "label": {
-        "en": "typical turnaround",
-        "ar": "مدة التسليم المعتادة"
+        "en": "to book on WhatsApp",
+        "ar": "للحجز على واتساب"
       }
     }
   ]

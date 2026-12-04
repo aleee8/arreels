@@ -1,40 +1,86 @@
 [
   {
-    "name": { "en": "Single Reel", "ar": "ريل واحد" },
-    "price": { "en": "From [$XX]", "ar": "ابتداءً من [$XX]" },
+    "name": {
+      "en": "Single Reel",
+      "ar": "ريل واحد"
+    },
+    "price": {
+      "en": "Message for a quote",
+      "ar": "راسلني لعرض السعر"
+    },
     "desc": {
       "en": "One promotional reel for a launch, an offer or a special event.",
       "ar": "ريل ترويجي واحد لافتتاح أو عرض أو مناسبة خاصة."
     },
     "features": {
-      "en": ["Filming on location", "Editing, color & music", "Text & captions", "1 round of changes"],
-      "ar": ["تصوير في موقعك", "مونتاج وتلوين وموسيقى", "نصوص وعناوين على الفيديو", "جولة تعديلات واحدة"]
+      "en": [
+        "Filming on location",
+        "Editing, color & music",
+        "Text & captions",
+        "1 round of changes"
+      ],
+      "ar": [
+        "تصوير في موقعك",
+        "مونتاج وتلوين وموسيقى",
+        "نصوص وعناوين على الفيديو",
+        "جولة تعديلات واحدة"
+      ]
     },
     "featured": false
   },
   {
-    "name": { "en": "Monthly Package", "ar": "الباقة الشهرية" },
-    "price": { "en": "From [$XXX] / month", "ar": "ابتداءً من [$XXX] شهرياً" },
+    "name": {
+      "en": "Monthly Package",
+      "ar": "الباقة الشهرية"
+    },
+    "price": {
+      "en": "Message for a quote",
+      "ar": "راسلني لعرض السعر"
+    },
     "desc": {
       "en": "Steady content that keeps your page active every week.",
       "ar": "محتوى منتظم يُبقي صفحتك نشطة كل أسبوع."
     },
     "features": {
-      "en": ["[4–8] reels per month", "Content ideas & planning", "Priority delivery", "Story clips included"],
-      "ar": ["[4–8] ريلز شهرياً", "أفكار وتخطيط للمحتوى", "أولوية في التسليم", "مقاطع ستوري مضمّنة"]
+      "en": [
+        "Fresh reels every week",
+        "Content ideas & planning",
+        "Priority delivery",
+        "Story clips included"
+      ],
+      "ar": [
+        "ريلز جديدة كل أسبوع",
+        "أفكار وتخطيط للمحتوى",
+        "أولوية في التسليم",
+        "مقاطع ستوري مضمّنة"
+      ]
     },
     "featured": true
   },
   {
-    "name": { "en": "Photo Shoot", "ar": "جلسة تصوير" },
-    "price": { "en": "From [$XX]", "ar": "ابتداءً من [$XX]" },
+    "name": {
+      "en": "Photo Shoot",
+      "ar": "جلسة تصوير"
+    },
+    "price": {
+      "en": "Message for a quote",
+      "ar": "راسلني لعرض السعر"
+    },
     "desc": {
       "en": "Product, food and brand photos to go with your reels.",
       "ar": "صور للمنتجات والطعام والعلامة التجارية ترافق الريلز."
     },
     "features": {
-      "en": ["Edited high-res photos", "Product & lifestyle shots", "Ready for posts & menus"],
-      "ar": ["صور معدّلة بدقة عالية", "لقطات للمنتجات وأسلوب الحياة", "جاهزة للمنشورات وقوائم الطعام"]
+      "en": [
+        "Edited high-res photos",
+        "Product & lifestyle shots",
+        "Ready for posts & menus"
+      ],
+      "ar": [
+        "صور معدّلة بدقة عالية",
+        "لقطات للمنتجات وأسلوب الحياة",
+        "جاهزة للمنشورات وقوائم الطعام"
+      ]
     },
     "featured": false
   }
