@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARreels | Promotional Reels, Videography &amp; Photography</title>
+  <meta name="description" content="ARreels creates scroll-stopping promotional reels for brands and businesses: videography, photography and editing.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ARreels | Promotional Reels">
+  <meta property="og:description" content="Scroll-stopping promotional reels for brands and businesses.">
+  <meta property="og:image" content="assets/images/og-cover.jpg">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ff3b30'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a class="logo" href="#top" aria-label="ARreels home"><span class="rec-dot"></span>AR<span class="logo-light">reels</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#work" data-i18n="navWork">Work</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <button class="lang-toggle" id="langToggle" type="button" lang="ar">عربي</button>
+    <a class="btn btn-accent btn-small nav-cta" data-href="whatsapp" data-i18n="navCta">Book a shoot</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal" data-i18n="role">Videographer · Photographer · Editor</p>
+          <h1 class="reveal" data-i18n-html="heroTitle">Reels that make people <em>stop&nbsp;scrolling.</em></h1>
+          <p class="lede reveal" data-i18n="heroLede">Promotional reels for brands and businesses, from the first idea to the final cut, ready to post.</p>
+          <div class="hero-ctas reveal">
+            <a class="btn btn-accent" data-href="whatsapp">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l.8-1.6-1.9-.9-.8.8a4.6 4.6 0 0 1-2.4-2.4l.8-.8-.9-1.9z" fill="currentColor"/></svg>
+              <span data-i18n="ctaWhatsapp">Message me on WhatsApp</span>
+            </a>
+            <a class="btn btn-ghost" href="#work"><span data-i18n="ctaWork">See my work</span> <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="frame">
+            <div class="frame-fallback">
+              <span class="ff-label">Showreel</span>
+              <span class="ff-hint">Add assets/videos/showreel.mp4</span>
+            </div>
+            <video id="heroVideo" muted loop autoplay playsinline preload="auto"></video>
+            <div class="viewfinder" aria-hidden="true">
+              <i class="vf-c tl"></i><i class="vf-c tr"></i><i class="vf-c bl"></i><i class="vf-c br"></i>
+              <div class="vf-top"><span class="vf-rec"><b></b>REC</span><span id="timecode">00:00:00:00</span></div>
+              <div class="vf-bottom"><span>1080×1920</span><span>30 FPS</span></div>
+            </div>
+          </div>
+          <div class="float-badge" id="heroBadge" aria-hidden="true"><strong></strong><span></span></div>
+        </div>
+      </div>
+      <a href="#work" class="scroll-cue" aria-label="Scroll to work"><span></span></a>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="Highlights">
+      <div class="container stats-grid" id="stats"></div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="workEyebrow">Selected work</p>
+            <h2 data-i18n="workTitle">Recent reels</h2>
+          </div>
+          <p data-i18n="workHint">Hover to preview. Tap any reel to watch it with sound.</p>
+        </div>
+        <div class="filters reveal" id="filters" role="group" aria-label="Filter reels by category"></div>
+        <div class="reel-grid" id="reelGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CLIENTS ============ -->
+    <section class="clients" aria-label="Clients">
+      <p class="clients-label" data-i18n="clientsLabel">Trusted by local businesses</p>
+      <div class="marquee-wrap">
+        <div class="marquee" id="marquee"></div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="servicesEyebrow">Services</p>
+            <h2 data-i18n="servicesTitle">What I can make for you</h2>
+          </div>
+          <p data-i18n="servicesHint">Every package includes filming, editing, music and captions, delivered in 9:16 and ready for Instagram and TikTok.</p>
+        </div>
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section section-tight" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="processEyebrow">How it works</p>
+            <h2 id="process-title" data-i18n="processTitle">From idea to posted</h2>
+          </div>
+        </div>
+        <div class="process-grid" id="process"></div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section section-tight" aria-labelledby="quotes-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="quotesEyebrow">Kind words</p>
+            <h2 id="quotes-title" data-i18n="quotesTitle">What clients say</h2>
+          </div>
+        </div>
+        <div class="quotes" id="quotes"></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo reveal" id="aboutPhoto">
+          <div class="photo-ph">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span data-i18n="photoPlaceholder">Photo of him filming</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="eyebrow reveal" data-i18n="aboutEyebrow">About</p>
+          <h2 class="reveal"><span data-i18n="aboutHi">Hi, I'm</span> <span data-text="firstName">Abderahman</span>.</h2>
+          <div class="about-body reveal" id="aboutBody"></div>
+          <p class="eyebrow bts-label reveal" data-i18n="btsLabel">Behind the scenes</p>
+          <div class="bts-strip reveal" id="bts"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="eyebrow reveal" data-i18n="contactEyebrow">Let's work together</p>
+        <h2 class="reveal" data-i18n-html="contactTitle">Got a business?<br><em>Let's make it move.</em></h2>
+        <p class="lede reveal" data-i18n="contactLede">Send a message with what you do and what you need. I usually reply the same day.</p>
+        <div class="hero-ctas reveal">
+          <a class="btn btn-accent btn-big" data-href="whatsapp" data-i18n="ctaWhatsapp">Message me on WhatsApp</a>
+          <a class="btn btn-ghost btn-big" data-href="instagram" data-i18n="ctaInstagram">DM on Instagram</a>
+        </div>
+        <ul class="contact-list reveal" id="contactList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#top"><span class="rec-dot"></span>AR<span class="logo-light">reels</span></a>
+      <p>© <span id="year"></span> <span data-text="ownerName">Abderahman Ramadan</span> · <span data-text="location"></span></p>
+      <a href="#top" class="to-top" data-i18n="toTop">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button (mobile) -->
+  <a class="wa-float" data-href="whatsapp" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l.8-1.6-1.9-.9-.8.8a4.6 4.6 0 0 1-2.4-2.4l.8-.8-.9-1.9z" fill="currentColor"/></svg>
+  </a>
+
+  <!-- Video lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Video player">
+    <button class="lb-close" id="lbClose" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="lb-inner">
+      <div class="lb-stage" id="lbStage"></div>
+      <p class="lb-caption" id="lbCaption"></p>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

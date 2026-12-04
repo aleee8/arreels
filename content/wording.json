@@ -1,0 +1,51 @@
+{
+  "pageTitle": { "en": "ARreels | Promotional Reels, Videography & Photography", "ar": "ARreels | ريلز ترويجية وتصوير فيديو وفوتوغرافي" },
+  "metaDescription": {
+    "en": "ARreels creates scroll-stopping promotional reels for brands and businesses: videography, photography and editing.",
+    "ar": "ARreels يصنع ريلز ترويجية تشدّ الانتباه للعلامات التجارية والأعمال: تصوير فيديو، تصوير فوتوغرافي ومونتاج."
+  },
+  "navWork": { "en": "Work", "ar": "أعمالي" },
+  "navServices": { "en": "Services", "ar": "الخدمات" },
+  "navAbout": { "en": "About", "ar": "من أنا" },
+  "navContact": { "en": "Contact", "ar": "تواصل" },
+  "navCta": { "en": "Book a shoot", "ar": "احجز تصوير" },
+  "role": { "en": "Videographer · Photographer · Editor", "ar": "تصوير فيديو · تصوير فوتوغرافي · مونتاج" },
+  "heroTitle": { "en": "Reels that make people <em>stop&nbsp;scrolling.</em>", "ar": "ريلز تخطف الانتباه<br><em>من أول ثانية.</em>" },
+  "heroLede": {
+    "en": "Promotional reels for brands and businesses, from the first idea to the final cut, ready to post.",
+    "ar": "ريلز ترويجية للعلامات التجارية والأعمال، من الفكرة الأولى حتى المونتاج النهائي، جاهزة للنشر."
+  },
+  "ctaWhatsapp": { "en": "Message me on WhatsApp", "ar": "راسلني على واتساب" },
+  "ctaWork": { "en": "See my work", "ar": "شاهد أعمالي" },
+  "workEyebrow": { "en": "Selected work", "ar": "أعمال مختارة" },
+  "workTitle": { "en": "Recent reels", "ar": "أحدث الريلز" },
+  "workHint": { "en": "Hover to preview. Tap any reel to watch it with sound.", "ar": "مرّر المؤشر للمعاينة، واضغط على أي ريل لمشاهدته بالصوت." },
+  "filterAll": { "en": "All", "ar": "الكل" },
+  "clientsLabel": { "en": "Trusted by local businesses", "ar": "أعمال محلية وثقت بي" },
+  "servicesEyebrow": { "en": "Services", "ar": "الخدمات" },
+  "servicesTitle": { "en": "What I can make for you", "ar": "ما الذي أقدّمه لك" },
+  "servicesHint": {
+    "en": "Every package includes filming, editing, music and captions, delivered in 9:16 and ready for Instagram and TikTok.",
+    "ar": "كل باقة تشمل التصوير والمونتاج والموسيقى والنصوص، بمقاس 9:16 وجاهزة لإنستغرام وتيك توك."
+  },
+  "mostPopular": { "en": "Most popular", "ar": "الأكثر طلباً" },
+  "askAbout": { "en": "Ask about this", "ar": "اسأل عن هذه الباقة" },
+  "processEyebrow": { "en": "How it works", "ar": "كيف نعمل" },
+  "processTitle": { "en": "From idea to posted", "ar": "من الفكرة إلى النشر" },
+  "quotesEyebrow": { "en": "Kind words", "ar": "آراء العملاء" },
+  "quotesTitle": { "en": "What clients say", "ar": "ماذا يقول العملاء" },
+  "aboutEyebrow": { "en": "About", "ar": "من أنا" },
+  "aboutHi": { "en": "Hi, I'm", "ar": "أهلاً، أنا" },
+  "photoPlaceholder": { "en": "Photo of him filming", "ar": "صورة له أثناء التصوير" },
+  "btsLabel": { "en": "Behind the scenes", "ar": "كواليس التصوير" },
+  "contactEyebrow": { "en": "Let's work together", "ar": "لنعمل معاً" },
+  "contactTitle": { "en": "Got a business?<br><em>Let's make it move.</em>", "ar": "لديك مشروع؟<br><em>لنجعله يتحرّك.</em>" },
+  "contactLede": {
+    "en": "Send a message with what you do and what you need. I usually reply the same day.",
+    "ar": "أرسل رسالة عن نشاطك وما تحتاجه. عادةً أردّ في اليوم نفسه."
+  },
+  "ctaInstagram": { "en": "DM on Instagram", "ar": "راسلني على إنستغرام" },
+  "toTop": { "en": "Back to top ↑", "ar": "للأعلى ↑" },
+  "videoSoon": { "en": "Video coming soon", "ar": "الفيديو قريباً" },
+  "switchTo": { "en": "Switch to Arabic", "ar": "التبديل إلى الإنجليزية" }
+}

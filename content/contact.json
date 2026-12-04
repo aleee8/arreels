@@ -1,0 +1,14 @@
+{
+  "defaultLanguage": "auto",
+  "ownerName": { "en": "Abderahman Ramadan", "ar": "عبد الرحمن رمضان" },
+  "firstName": { "en": "Abderahman", "ar": "عبد الرحمن" },
+  "location": { "en": "[City, Country]", "ar": "[المدينة، البلد]" },
+  "whatsappNumber": "",
+  "whatsappMessage": {
+    "en": "Hi Abderahman! I saw your portfolio and I'd like to talk about a reel for my business.",
+    "ar": "مرحباً عبد الرحمن! شاهدت أعمالك وأرغب بالتحدث عن ريل لنشاطي التجاري."
+  },
+  "email": "",
+  "instagram": "ar.reels1",
+  "instagramPersonal": "abderahmanramadann"
+}

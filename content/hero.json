@@ -1,0 +1,10 @@
+{
+  "showreel": "",
+  "heroBadge": { "value": "4,091", "label": { "en": "views on a single reel", "ar": "مشاهدة لريل واحد" } },
+  "stats": [
+    { "value": "4K+", "label": { "en": "views on a single reel", "ar": "مشاهدة لريل واحد" } },
+    { "value": "12+", "label": { "en": "promo reels published", "ar": "ريل ترويجي منشور" } },
+    { "value": "[#]", "label": { "en": "businesses served", "ar": "عميل تعاملت معه" } },
+    { "value": "[48h]", "label": { "en": "typical turnaround", "ar": "مدة التسليم المعتادة" } }
+  ]
+}
