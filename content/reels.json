@@ -1,5 +1,6 @@
 [
   {
+    "video": "/assets/videos/subtraction-preview-720p-1.mp4",
     "title": {
       "en": "Grand opening teaser",
       "ar": "إعلان الافتتاح"
@@ -11,7 +12,8 @@
     "category": {
       "en": "Food & Drinks",
       "ar": "مطاعم ومشروبات"
-    }
+    },
+    "cover": "/assets/images/cover-1.png"
   },
   {
     "title": {
