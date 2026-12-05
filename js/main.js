@@ -40,8 +40,8 @@
       pin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
     };
     const PALETTES = [
-      ["#ff3b30", "#4a0d1f"], ["#ffb547", "#6b240c"], ["#5b8cff", "#121838"], ["#2fd3a0", "#0b3530"],
-      ["#c86bff", "#250d40"], ["#ff6fa8", "#3d0f28"], ["#ffd84d", "#4a3208"], ["#4fd1ff", "#0b2a3d"],
+      ["#c9a27e", "#3a271b"], ["#8a6448", "#1c1a17"], ["#b08d6e", "#4a3324"], ["#5c3f2c", "#1c1a17"],
+      ["#d8c3a5", "#5c3f2c"], ["#9c7656", "#2b1f16"], ["#e0cdb2", "#6e4c36"], ["#7a5a42", "#1c1a17"],
     ];
 
     // Instagram: accepts "ar.reels1", "@ar.reels1" or a full profile link
