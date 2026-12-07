@@ -1,7 +1,7 @@
 {
   "showreel": "/assets/videos/showreel.mp4",
   "heroBadge": {
-    "value": "30k",
+    "value": "184k",
     "label": {
       "en": "views on a single reel",
       "ar": "مشاهدة لريل واحد"
@@ -9,14 +9,14 @@
   },
   "stats": [
     {
-      "value": "4K+",
+      "value": "100K+",
       "label": {
         "en": "views on a single reel",
         "ar": "مشاهدة لريل واحد"
       }
     },
     {
-      "value": "12+",
+      "value": "100+",
       "label": {
         "en": "promo reels published",
         "ar": "ريل ترويجي منشور"
