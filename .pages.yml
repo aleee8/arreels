@@ -270,7 +270,7 @@ content:
     path: content/wording.json
     fields:
       - { name: role, label: Small line above the headline, component: bi }
-      - { name: heroTitle, label: "Big headline (<em>…</em> = red words, <br> = new line)", component: biText }
+      - { name: heroTitle, label: "Big headline (<em>…</em> = brown words, <br> = new line)", component: biText }
       - { name: heroLede, label: Text under the headline, component: biText }
       - { name: ctaWhatsapp, label: WhatsApp button, component: bi }
       - { name: ctaWork, label: '"See my work" button', component: bi }
@@ -279,7 +279,7 @@ content:
       - { name: navServices, label: "Menu: Services", component: bi }
       - { name: navAbout, label: "Menu: About", component: bi }
       - { name: navContact, label: "Menu: Contact", component: bi }
-      - { name: navCta, label: Red button in the top bar, component: bi }
+      - { name: navCta, label: Brown button in the top bar, component: bi }
       - { name: workEyebrow, label: "Reels: small label", component: bi }
       - { name: workTitle, label: "Reels: heading", component: bi }
       - { name: workHint, label: "Reels: hint text", component: biText }
@@ -299,7 +299,7 @@ content:
       - { name: photoPlaceholder, label: Text shown when there's no photo, component: bi }
       - { name: btsLabel, label: Behind-the-scenes label, component: bi }
       - { name: contactEyebrow, label: "Contact: small label", component: bi }
-      - { name: contactTitle, label: "Contact: big heading (<em>…</em> = red words, <br> = new line)", component: biText }
+      - { name: contactTitle, label: "Contact: big heading (<em>…</em> = brown words, <br> = new line)", component: biText }
       - { name: contactLede, label: "Contact: text", component: biText }
       - { name: toTop, label: '"Back to top" link', component: bi }
       - { name: videoSoon, label: '"Video coming soon" text', component: bi }
