@@ -39,8 +39,8 @@
       "ar": "البهارات السبعة اللبنانية"
     },
     "client": {
-      "en": "",
-      "ar": ""
+      "en": "Al Shahhal",
+      "ar": "الشهال للعطارة"
     },
     "category": {
       "en": "Food",
@@ -93,134 +93,6 @@
     "category": {
       "en": "Fashion",
       "ar": "أزياء"
-    }
-  },
-  {
-    "video": "/assets/videos/espresso-reveal.mp4",
-    "cover": "/assets/images/espresso-reveal.jpg",
-    "title": {
-      "en": "Espresso machine reveal",
-      "ar": "كشف ماكينة الإسبريسو"
-    },
-    "client": {
-      "en": "Sample",
-      "ar": "مثال"
-    },
-    "category": {
-      "en": "Product",
-      "ar": "منتجات"
-    }
-  },
-  {
-    "video": "/assets/videos/street-challenge.mp4",
-    "cover": "/assets/images/street-challenge.jpg",
-    "title": {
-      "en": "Street challenge",
-      "ar": "تحدٍّ في الشارع"
-    },
-    "client": {
-      "en": "Sample",
-      "ar": "مثال"
-    },
-    "category": {
-      "en": "Lifestyle",
-      "ar": "لايف ستايل"
-    }
-  },
-  {
-    "video": "/assets/videos/subtraction-preview-720p.mp4",
-    "cover": "/assets/images/editing-explained.jpg",
-    "title": {
-      "en": "Editing, explained",
-      "ar": "المونتاج ببساطة"
-    },
-    "client": {
-      "en": "Sample",
-      "ar": "مثال"
-    },
-    "category": {
-      "en": "Motion graphics",
-      "ar": "موشن جرافيك"
-    }
-  },
-  {
-    "video": "/assets/videos/basketball-3d.mp4",
-    "cover": "/assets/images/basketball-3d.jpg",
-    "title": {
-      "en": "Basketball in 3D",
-      "ar": "كرة السلة بالأبعاد الثلاثة"
-    },
-    "client": {
-      "en": "Sample",
-      "ar": "مثال"
-    },
-    "category": {
-      "en": "Sports",
-      "ar": "رياضة"
-    }
-  },
-  {
-    "video": "/assets/videos/brick-breakdown.mp4",
-    "cover": "/assets/images/brick-breakdown.jpg",
-    "title": {
-      "en": "Product, part by part",
-      "ar": "المنتج قطعةً قطعة"
-    },
-    "client": {
-      "en": "Sample",
-      "ar": "مثال"
-    },
-    "category": {
-      "en": "Product",
-      "ar": "منتجات"
-    }
-  },
-  {
-    "video": "/assets/videos/coder-story.mp4",
-    "cover": "/assets/images/coder-story.jpg",
-    "title": {
-      "en": "A coder's story",
-      "ar": "قصة مبرمج"
-    },
-    "client": {
-      "en": "Sample",
-      "ar": "مثال"
-    },
-    "category": {
-      "en": "Lifestyle",
-      "ar": "لايف ستايل"
-    }
-  },
-  {
-    "video": "/assets/videos/discord-preview-720p.mp4",
-    "cover": "/assets/images/discord-story.jpg",
-    "title": {
-      "en": "A brand's story",
-      "ar": "قصة علامة تجارية"
-    },
-    "client": {
-      "en": "Sample",
-      "ar": "مثال"
-    },
-    "category": {
-      "en": "Motion graphics",
-      "ar": "موشن جرافيك"
-    }
-  },
-  {
-    "video": "/assets/videos/lebanon-numbers.mp4",
-    "cover": "/assets/images/lebanon-numbers.jpg",
-    "title": {
-      "en": "The game in numbers",
-      "ar": "المباراة بالأرقام"
-    },
-    "client": {
-      "en": "Sample",
-      "ar": "مثال"
-    },
-    "category": {
-      "en": "Sports",
-      "ar": "رياضة"
     }
   }
 ]
