@@ -1,58 +1,226 @@
 [
   {
+    "video": "/assets/videos/sep-winter-collection.mp4",
+    "cover": "/assets/images/sep-winter-collection.jpg",
+    "title": {
+      "en": "Winter collection drop",
+      "ar": "إطلاق مجموعة الشتاء"
+    },
+    "client": {
+      "en": "SEP",
+      "ar": "SEP"
+    },
+    "category": {
+      "en": "Fashion",
+      "ar": "أزياء"
+    }
+  },
+  {
+    "video": "/assets/videos/palma-football-pitch.mp4",
+    "cover": "/assets/images/palma-football-pitch.jpg",
+    "title": {
+      "en": "Football pitch promo",
+      "ar": "ترويج ملعب كرة قدم"
+    },
+    "client": {
+      "en": "Palma",
+      "ar": "Palma"
+    },
+    "category": {
+      "en": "Sports",
+      "ar": "رياضة"
+    }
+  },
+  {
+    "video": "/assets/videos/seven-spices.mp4",
+    "cover": "/assets/images/seven-spices.jpg",
+    "title": {
+      "en": "Lebanese seven spices",
+      "ar": "البهارات السبعة اللبنانية"
+    },
+    "client": {
+      "en": "",
+      "ar": ""
+    },
+    "category": {
+      "en": "Food",
+      "ar": "مأكولات"
+    }
+  },
+  {
+    "video": "/assets/videos/masri-garage-clothes.mp4",
+    "cover": "/assets/images/masri-garage-clothes.jpg",
+    "title": {
+      "en": "Clothes deal at the garage",
+      "ar": "عرض ملابس في الكاراج"
+    },
+    "client": {
+      "en": "Masri Garage",
+      "ar": "Masri Garage"
+    },
+    "category": {
+      "en": "Fashion",
+      "ar": "أزياء"
+    }
+  },
+  {
+    "video": "/assets/videos/sweets-story.mp4",
+    "cover": "/assets/images/sweets-story.jpg",
+    "title": {
+      "en": "The story behind the sweets",
+      "ar": "القصة وراء الحلويات"
+    },
+    "client": {
+      "en": "",
+      "ar": ""
+    },
+    "category": {
+      "en": "Food",
+      "ar": "مأكولات"
+    }
+  },
+  {
+    "video": "/assets/videos/sep-passport-hoodie.mp4",
+    "cover": "/assets/images/sep-passport-hoodie.jpg",
+    "title": {
+      "en": "The passport hoodie",
+      "ar": "هودي جواز السفر"
+    },
+    "client": {
+      "en": "SEP",
+      "ar": "SEP"
+    },
+    "category": {
+      "en": "Fashion",
+      "ar": "أزياء"
+    }
+  },
+  {
     "video": "/assets/videos/espresso-reveal.mp4",
     "cover": "/assets/images/espresso-reveal.jpg",
-    "title": { "en": "Espresso machine reveal", "ar": "كشف ماكينة الإسبريسو" },
-    "client": { "en": "Sample", "ar": "مثال" },
-    "category": { "en": "Product", "ar": "منتجات" }
+    "title": {
+      "en": "Espresso machine reveal",
+      "ar": "كشف ماكينة الإسبريسو"
+    },
+    "client": {
+      "en": "Sample",
+      "ar": "مثال"
+    },
+    "category": {
+      "en": "Product",
+      "ar": "منتجات"
+    }
   },
   {
     "video": "/assets/videos/street-challenge.mp4",
     "cover": "/assets/images/street-challenge.jpg",
-    "title": { "en": "Street challenge", "ar": "تحدٍّ في الشارع" },
-    "client": { "en": "Sample", "ar": "مثال" },
-    "category": { "en": "Lifestyle", "ar": "لايف ستايل" }
+    "title": {
+      "en": "Street challenge",
+      "ar": "تحدٍّ في الشارع"
+    },
+    "client": {
+      "en": "Sample",
+      "ar": "مثال"
+    },
+    "category": {
+      "en": "Lifestyle",
+      "ar": "لايف ستايل"
+    }
   },
   {
     "video": "/assets/videos/subtraction-preview-720p.mp4",
     "cover": "/assets/images/editing-explained.jpg",
-    "title": { "en": "Editing, explained", "ar": "المونتاج ببساطة" },
-    "client": { "en": "Sample", "ar": "مثال" },
-    "category": { "en": "Motion graphics", "ar": "موشن جرافيك" }
+    "title": {
+      "en": "Editing, explained",
+      "ar": "المونتاج ببساطة"
+    },
+    "client": {
+      "en": "Sample",
+      "ar": "مثال"
+    },
+    "category": {
+      "en": "Motion graphics",
+      "ar": "موشن جرافيك"
+    }
   },
   {
     "video": "/assets/videos/basketball-3d.mp4",
     "cover": "/assets/images/basketball-3d.jpg",
-    "title": { "en": "Basketball in 3D", "ar": "كرة السلة بالأبعاد الثلاثة" },
-    "client": { "en": "Sample", "ar": "مثال" },
-    "category": { "en": "Sports", "ar": "رياضة" }
+    "title": {
+      "en": "Basketball in 3D",
+      "ar": "كرة السلة بالأبعاد الثلاثة"
+    },
+    "client": {
+      "en": "Sample",
+      "ar": "مثال"
+    },
+    "category": {
+      "en": "Sports",
+      "ar": "رياضة"
+    }
   },
   {
     "video": "/assets/videos/brick-breakdown.mp4",
     "cover": "/assets/images/brick-breakdown.jpg",
-    "title": { "en": "Product, part by part", "ar": "المنتج قطعةً قطعة" },
-    "client": { "en": "Sample", "ar": "مثال" },
-    "category": { "en": "Product", "ar": "منتجات" }
+    "title": {
+      "en": "Product, part by part",
+      "ar": "المنتج قطعةً قطعة"
+    },
+    "client": {
+      "en": "Sample",
+      "ar": "مثال"
+    },
+    "category": {
+      "en": "Product",
+      "ar": "منتجات"
+    }
   },
   {
     "video": "/assets/videos/coder-story.mp4",
     "cover": "/assets/images/coder-story.jpg",
-    "title": { "en": "A coder's story", "ar": "قصة مبرمج" },
-    "client": { "en": "Sample", "ar": "مثال" },
-    "category": { "en": "Lifestyle", "ar": "لايف ستايل" }
+    "title": {
+      "en": "A coder's story",
+      "ar": "قصة مبرمج"
+    },
+    "client": {
+      "en": "Sample",
+      "ar": "مثال"
+    },
+    "category": {
+      "en": "Lifestyle",
+      "ar": "لايف ستايل"
+    }
   },
   {
     "video": "/assets/videos/discord-preview-720p.mp4",
     "cover": "/assets/images/discord-story.jpg",
-    "title": { "en": "A brand's story", "ar": "قصة علامة تجارية" },
-    "client": { "en": "Sample", "ar": "مثال" },
-    "category": { "en": "Motion graphics", "ar": "موشن جرافيك" }
+    "title": {
+      "en": "A brand's story",
+      "ar": "قصة علامة تجارية"
+    },
+    "client": {
+      "en": "Sample",
+      "ar": "مثال"
+    },
+    "category": {
+      "en": "Motion graphics",
+      "ar": "موشن جرافيك"
+    }
   },
   {
     "video": "/assets/videos/lebanon-numbers.mp4",
     "cover": "/assets/images/lebanon-numbers.jpg",
-    "title": { "en": "The game in numbers", "ar": "المباراة بالأرقام" },
-    "client": { "en": "Sample", "ar": "مثال" },
-    "category": { "en": "Sports", "ar": "رياضة" }
+    "title": {
+      "en": "The game in numbers",
+      "ar": "المباراة بالأرقام"
+    },
+    "client": {
+      "en": "Sample",
+      "ar": "مثال"
+    },
+    "category": {
+      "en": "Sports",
+      "ar": "رياضة"
+    }
   }
 ]
